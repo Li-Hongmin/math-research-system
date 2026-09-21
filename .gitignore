@@ -1,0 +1,18 @@
+# Disposable execution layer
+scratch/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Environments and caches
+.venv/
+__pycache__/
+.DS_Store
