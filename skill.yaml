@@ -1,0 +1,5 @@
+name: "research_agent_method"
+title: "Research Agent Method"
+description: "Run open-ended mathematics research with AI agents so the workspace accumulates results instead of activity, using result-neutral goals, bounded work pulses, numbered result notes and a cold audit before anything ships."
+category: "Work and knowledge"
+include_in_prompt: true
